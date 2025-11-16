@@ -1,0 +1,217 @@
+/* Hero Section */
+
+.hero {
+    padding: 80px 0;
+}
+
+/* Align left and right sides evenly */
+#hero .row.align-items-center {
+    display: flex;
+    align-items: center;       /* Vertical alignment */
+    justify-content: space-between;
+}
+
+/* Make both columns equal height & centered */
+#hero .col-lg-5,
+#hero .col-lg-7 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+/* LEFT IMAGE AREA */
+.hero-image {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Prevent floating cards from affecting layout */
+.floating-card {
+    position: absolute;
+    z-index: 3;
+}
+
+/* Add spacing on the right side section */
+.hero-content {
+    padding-left: 40px;
+}
+
+/* ------- RIGHT SIDE CARDS -------- */
+
+.info-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 20px;
+}
+
+.info-card {
+    padding: 25px;
+    border-radius: 14px;
+    color: white;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.25);
+}
+
+.info-card .icon {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.info-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.info-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* Card Colors */
+.card-blue {
+    background: #3E7CB1;
+}
+
+.card-green {
+    background: #2C8A7E;
+}
+
+.card-teal {
+    background: #1B9AAA;
+}
+
+/* Card Buttons */
+.card-btn {
+    background: #FF6B6B;
+    padding: 8px 18px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background: #FF4D4D;
+}
+
+/* ------- RESPONSIVE ------- */
+@media (max-width: 768px) {
+    #hero .row.align-items-center {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        padding-left: 0;
+        margin-top: 25px;
+    }
+}
+
+/* STOP ALL MOVING/SHIFT EFFECTS ON LEFT IMAGE AREA */
+.hero-image,
+.hero-image img.main-image,
+.floating-card,
+.emergency-card,
+.stats-card {
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+}
+
+
+/* Wrapper to force box under the image */
+.hero-image-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* Centers both image & box */
+}
+
+/* Reduce image top margin */
+.main-image.reduced-margin {
+    margin-top: 20px;
+    width: 100%;           /* Ensures image takes full column width */
+    border-radius: 20px;   /* Optional: matches your design */
+}
+
+/* BOX should stay directly below image */
+.image-feature-box {
+    width: 100%;           /* FULL WIDTH under image */
+    max-width: 90%;        /* Slight padding inside column */
+    margin-top: 15px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+/* Title */
+.image-feature-box h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #2c8a7e;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Items inside the box */
+.image-feature-items {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* Individual card items */
+.if-item {
+    background: #f4f8f9;
+    padding: 12px;
+    flex: 1;
+    text-align: center;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+}
+
+.if-item i {
+    font-size: 1.4rem;
+    color: #1b9aaa;
+    margin-bottom:
+}
+.col-lg-5 {
+    margin-top: 65px;
+}
+
+
+/* Banner section */
+#top-banner {
+    margin-top: 80px; /* Space below navbar */
+    padding: 0 20px;  /* Optional side padding */
+}
+
+/* Banner image */
+.banner-wrapper {
+    width: 100%;
+}
+
+.banner-img {
+    width: 100%;
+    height: 380px;          /* You can increase or reduce */
+    object-fit: cover;      /* Clean crop */
+    border-radius: 16px;    /* Smooth edges */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
